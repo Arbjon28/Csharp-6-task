@@ -1,0 +1,37 @@
+@rootURL = http://localhost:5253
+
+GET {{rootURL}}/api/todo
+Accept: application/json
+
+###
+
+GET {{rootURL}}/api/todo/1
+Accept: application/json
+
+###
+
+POST {{rootURL}}/api/todo
+Content-Type: application/json
+
+{
+    "id": 5,
+    "title": "Reading",
+    "description": "Read 20 Pages Of The Book: Atomic Habits.",
+    "isCompleted": true
+}
+
+###
+
+PUT {{rootURL}}/api/todo/4
+Content-Type: application/json
+
+{
+    "id": 4,
+    "title": "Preparing For Physics Exam",
+    "description": "Learn Every Concept.",
+    "isCompleted": false
+}
+
+###
+
+DELETE {{rootURL}}/api/todo/3
